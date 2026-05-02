@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary dark theme -->
+    <color name="background_dark">#1a1a1a</color>
+    <color name="surface_dark">#2d2d2d</color>
+    <color name="surface_variant">#383838</color>
+    <color name="accent_blue">#2196f3</color>
+    <color name="accent_blue_dark">#1976d2</color>
+    <color name="accent_blue_light">#64b5f6</color>
+    <color name="status_green">#4caf50</color>
+    <color name="status_red">#f44336</color>
+    <color name="status_yellow">#ff9800</color>
+    <color name="text_primary">#ffffff</color>
+    <color name="text_secondary">#b0b0b0</color>
+    <color name="text_hint">#757575</color>
+    <color name="divider">#3d3d3d</color>
+    <color name="ripple">#1affffff</color>
+    <color name="card_background">#2d2d2d</color>
+    <color name="card_stroke">#3d3d3d</color>
+    <color name="progress_background">#383838</color>
+    <color name="log_background">#1e1e1e</color>
+</resources>

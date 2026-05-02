@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- W letter for Workbox -->
+    <path
+        android:fillColor="#2196f3"
+        android:pathData="M30,38 L38,70 L46,48 L54,70 L62,38" />
+    <path
+        android:fillColor="#2196f3"
+        android:pathData="M54,70 L62,48 L70,70 L78,38" />
+    <!-- AI badge -->
+    <path
+        android:fillColor="#4caf50"
+        android:pathData="M72,28m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,28 L71,32 L73,28 L72,28 L71.5,29.5 L71,28Z M75,28 L73,32 L75,32 L75.3,31.2 L76.7,31.2 L77,32 L79,32 L77,28Z M75.5,29.5 L76.3,30.5 L74.7,30.5Z" />
+</vector>
